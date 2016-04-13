@@ -6,3 +6,5 @@ http://node-together.herokuapp.com/
 
 ### Github CheatSheet
 https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
+
+### GIT basics
